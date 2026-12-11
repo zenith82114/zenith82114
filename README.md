@@ -15,7 +15,6 @@
 
 ## Problem Solving
 
-- [QOJ](https://qoj.ac/user/profile/zenith82114)
-- Baekjoon Online Judge (until 2026.4.28, Rank #92)
+On [Baekjoon Online Judge](https://acmicpc.net) + [solved.ac](https://solved.ac) (Rank #65 as of Dec 2026)
 
-[![solved.ac badge](http://mazassumnida.wtf/api/v2/generate_badge?boj=zenith82114)](https://solved.ac/zenith82114/)
+[![solved.ac badge](http://mazassumnida.wtf/api/v2/generate_badge?boj=zenith82114)](https://solved.ac/u/zenith82114/)
